@@ -1,10 +1,16 @@
+import Teoria from "./components/Teoria";
 
 function App() {
- 
-
+  //aqui va la logica del componente
   return (
-    <h1>Hola Mundo</h1>
-  )
+    //aqui puedo agregar un poco de logica
+
+    <main className="container my-3">
+      {/* aqui va el maquetado del componente */}
+      <h1>Practica de React</h1>
+      <Teoria></Teoria>
+    </main>
+  );
 }
 
-export default App
+export default App;
