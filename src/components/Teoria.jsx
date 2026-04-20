@@ -1,5 +1,5 @@
-const Teoria = (props) => {
-    console.log(props.cursoProps);
+const Teoria = ({comisionProps, cursoProps}) => {
+    
   return (
     <section>
       <h2>Teoria de React</h2>
@@ -31,7 +31,7 @@ const Teoria = (props) => {
       </p>
       <h2>Practica de props</h2>
       <div className="alert alert-primary" role="alert">
-        comision: {props.comisionProps} - curso: {props.cursoProps}
+        comision: {comisionProps} - curso: {cursoProps}
       </div>
     </section>
   );
